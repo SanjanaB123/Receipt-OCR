@@ -205,6 +205,11 @@ experiments/logs/
 experiments/runs/
 experiments/wandb/
 
+# Large model files
+*.bin
+data/sroie/layoutlm-base-uncased/pytorch_model.bin
+data/sroie/layoutlm-base-uncased/training_args.bin
+
 # Large data files (keep structure, ignore content)
 data/sroie/train/img/*.jpg
 data/sroie/test/img/*.jpg
