@@ -1,0 +1,52 @@
+# Configuration file for text detection training
+model:
+  name: "dbnet"
+  backbone: "resnet50"
+  pretrained: true
+  num_classes: 1
+
+data:
+  train_path: "data/sroie/train"
+  val_path: "data/sroie/test"
+  test_path: "data/sroie/test"
+  image_size: [640, 640]
+  
+training:
+  batch_size: 8
+  num_epochs: 100
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  num_workers: 4
+  
+  # Data augmentation
+  augmentation:
+    rotation: 15
+    brightness: 0.2
+    contrast: 0.2
+    noise: 0.1
+
+validation:
+  batch_size: 16
+  iou_threshold: 0.5
+
+optimizer:
+  name: "adam"
+  lr: 0.001
+  weight_decay: 0.0001
+
+scheduler:
+  name: "cosine"
+  T_max: 100
+  eta_min: 0.00001
+
+loss:
+  name: "db_loss"
+  alpha: 1.0  # probability loss weight
+  beta: 10.0  # threshold loss weight
+  gamma: 1.0  # binary loss weight
+
+logging:
+  log_dir: "experiments/logs"
+  save_dir: "experiments/checkpoints"
+  log_interval: 100
+  val_interval: 1000
