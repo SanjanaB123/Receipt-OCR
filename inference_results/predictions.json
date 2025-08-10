@@ -1,0 +1,332 @@
+[
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 0,
+    "bbox": [98, 26, 321, 66],
+    "predicted": "T4N CH4Y YFE",
+    "ground_truth": "TAN CHAY YEE"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 1,
+    "bbox": [138, 95, 279, 120],
+    "predicted": "** C0PY *",
+    "ground_truth": "*** COPY ***"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 2,
+    "bbox": [80, 119, 329, 140],
+    "predicted": "OJC M4RKEIT1NG SDM BHD",
+    "ground_truth": "OJC MARKETING SDN BHD"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 3,
+    "bbox": [129, 142, 287, 160],
+    "predicted": "R0C N0 538358-H",
+    "ground_truth": "ROC NO: 538358-H"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 4,
+    "bbox": [104, 163, 306, 182],
+    "predicted": "NO 2 & 4 JALN BAYY 4",
+    "ground_truth": "NO 2 & 4, JALAN BAYU 4,"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 5,
+    "bbox": [123, 185, 286, 205],
+    "predicted": "B4NDAR S3R1 AL4M",
+    "ground_truth": "BANDAR SERI ALAM,"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 6,
+    "bbox": [116, 205, 292, 223],
+    "predicted": "81750 M4S4I, J0HOR",
+    "ground_truth": "81750 MASAI, JOHOR"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 7,
+    "bbox": [69, 226, 339, 248],
+    "predicted": "TEL:07-388 2218 F4X:07-38B 821B",
+    "ground_truth": "TEL:07-388 2218 FAX:07-388 8218"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 8,
+    "bbox": [110, 249, 300, 272],
+    "predicted": "EMAlL: N0@0JCGROVP.C0M",
+    "ground_truth": "EMAIL:NG@OJCGROUP.COM"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 9,
+    "bbox": [145, 291, 266, 313],
+    "predicted": "T4X INVOlCE",
+    "ground_truth": "TAX INVOICE"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 10,
+    "bbox": [27, 326, 109, 341],
+    "predicted": "INVO1CE N0",
+    "ground_truth": "INVOICE NO"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 11,
+    "bbox": [116, 322, 259, 343],
+    "predicted": ": PEGIV-10307G5",
+    "ground_truth": ": PEGIV-1030765"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 12,
+    "bbox": [25, 347, 72, 365],
+    "predicted": "D4TE",
+    "ground_truth": "DATE"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 13,
+    "bbox": [121, 348, 326, 363],
+    "predicted": ": 15/01/2019 11:05:1B AM",
+    "ground_truth": ": 15/01/2019 11:05:16 AM"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 14,
+    "bbox": [20, 369, 84, 387],
+    "predicted": "CASHEER",
+    "ground_truth": "CASHIER"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 15,
+    "bbox": [120, 367, 253, 385],
+    "predicted": ": N6 CHU4N MlN",
+    "ground_truth": ": NG CHUAN MIN"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 16,
+    "bbox": [29, 390, 180, 408],
+    "predicted": "SALES PERSOR : FAT1N",
+    "ground_truth": "SALES PERSON : FATIN"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 17,
+    "bbox": [27, 412, 71, 429],
+    "predicted": "B1LL T0",
+    "ground_truth": "BILL TO"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 18,
+    "bbox": [119, 412, 365, 428],
+    "predicted": ": THE PE4K QUARRY W0RKS",
+    "ground_truth": ": THE PEAK QUARRY WORKS"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 19,
+    "bbox": [23, 441, 87, 465],
+    "predicted": "ADDR3SS",
+    "ground_truth": "ADDRESS"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 20,
+    "bbox": [112, 444, 140, 459],
+    "predicted": ";",
+    "ground_truth": ":."
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 21,
+    "bbox": [26, 527, 114, 543],
+    "predicted": "DESCR1PTl0N",
+    "ground_truth": "DESCRIPTION"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 22,
+    "bbox": [183, 525, 210, 544],
+    "predicted": "Q7Y",
+    "ground_truth": "QTY"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 23,
+    "bbox": [231, 526, 274, 544],
+    "predicted": "PRlCE",
+    "ground_truth": "PRICE"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 24,
+    "bbox": [295, 528, 357, 544],
+    "predicted": "AM0LNT",
+    "ground_truth": "AMOUNT"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 25,
+    "bbox": [22, 550, 105, 564],
+    "predicted": "00000011I",
+    "ground_truth": "000000111"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 26,
+    "bbox": [199, 550, 215, 565],
+    "predicted": "I",
+    "ground_truth": "1"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 27,
+    "bbox": [217, 549, 271, 566],
+    "predicted": "193.0O",
+    "ground_truth": "193.00"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 28,
+    "bbox": [304, 549, 383, 566],
+    "predicted": "193.00 5R",
+    "ground_truth": "193.00 SR"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 29,
+    "bbox": [22, 576, 254, 591],
+    "predicted": "KING5 SAFETY 5HOES KWD BOS",
+    "ground_truth": "KINGS SAFETY SHOES KWD B05"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 30,
+    "bbox": [28, 611, 73, 633],
+    "predicted": "QTY; 1",
+    "ground_truth": "QTY: 1"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 31,
+    "bbox": [108, 610, 250, 629],
+    "predicted": "T0TAL EXCLDE GST;",
+    "ground_truth": "TOTAL EXCLUDE GST:"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 32,
+    "bbox": [299, 613, 354, 629],
+    "predicted": "193,00",
+    "ground_truth": "193.00"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 33,
+    "bbox": [122, 632, 252, 653],
+    "predicted": "TOTAL GST @6%",
+    "ground_truth": "TOTAL GST @6%:"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 34,
+    "bbox": [319, 633, 357, 652],
+    "predicted": "0.0",
+    "ground_truth": "0.00"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 35,
+    "bbox": [103, 654, 253, 673],
+    "predicted": "TOTAL INCLUSlVE G5T;",
+    "ground_truth": "TOTAL INCLUSIVE GST:"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 36,
+    "bbox": [305, 656, 357, 672],
+    "predicted": "l93.0O",
+    "ground_truth": "193.00"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 37,
+    "bbox": [158, 675, 251, 691],
+    "predicted": "R0UND AMT",
+    "ground_truth": "ROUND AMT:"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 38,
+    "bbox": [319, 674, 357, 691],
+    "predicted": "0,00",
+    "ground_truth": "0.00"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 39,
+    "bbox": [173, 697, 240, 718],
+    "predicted": "T0TAL",
+    "ground_truth": "TOTAL:"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 40,
+    "bbox": [290, 699, 355, 718],
+    "predicted": "193.OO",
+    "ground_truth": "193.00"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 41,
+    "bbox": [145, 729, 231, 745],
+    "predicted": "VlSA CA RD",
+    "ground_truth": "VISA CARD"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 42,
+    "bbox": [304, 729, 356, 746],
+    "predicted": "193.0",
+    "ground_truth": "193.00"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 43,
+    "bbox": [93, 751, 228, 769],
+    "predicted": "XXXXXXXXXXXX43I8",
+    "ground_truth": "XXXXXXXXXXXX4318"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 44,
+    "bbox": [89, 772, 231, 793],
+    "predicted": "APPR0VAL C0DE:OOO",
+    "ground_truth": "APPROVAL CODE:000"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 45,
+    "bbox": [34, 843, 371, 866],
+    "predicted": "G00DS S0LD ARE N0T RETURNABLE & REFVNDABLE",
+    "ground_truth": "GOODS SOLD ARE NOT RETURNABLE & REFUNDABLE"
+  },
+  {
+    "image": "X00016469670.jpg",
+    "box_id": 46,
+    "bbox": [44, 865, 362, 886],
+    "predicted": "****TH4NK Y0U. PLEA5E C0ME AGA1N***",
+    "ground_truth": "****THANK YOU. PLEASE COME AGAIN.****"
+  }
+]
+

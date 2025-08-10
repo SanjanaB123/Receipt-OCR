@@ -1,12 +1,71 @@
-# Receipt OCR System - Target Achievement Project
+# Receipt OCR System
 
-A PyTorch-based receipt OCR system designed to achieve **>85% IoU detection** and **>90% character accuracy** using the SROIE dataset.
+A simplified PyTorch implementation for receipt text detection and recognition, designed to achieve >85% IoU detection and >90% character accuracy on SROIE dataset.
 
-## 🎯 Project Goals
+## Quick Start
 
-- **Detection**: >85% IoU for text region detection using DBNet
-- **Recognition**: >90% character accuracy using CRNN with attention
-- **Entity Extraction**: Structured extraction of company, date, address, and total
+1. **Install dependencies:**
+```bash
+pip install -r requirements.txt
+```
+
+2. **Train the model:**
+```bash
+python train.py --config configs/config.yaml
+```
+
+3. **Evaluate results:**
+```bash
+python evaluation/evaluate.py
+```
+
+## Project Structure
+
+```
+Receipt-OCR/
+├── models/           # DBNet (detection) and CRNN (recognition) models
+├── utils/            # Dataset loading utilities for SROIE data
+├── evaluation/       # Metrics and evaluation scripts
+├── configs/          # Training configuration
+├── data/sroie/       # SROIE dataset (train/test with img/box/entities)
+└── train.py          # Main training script
+```
+
+## Dataset Structure
+
+Your SROIE data should be organized as:
+```
+data/sroie/
+├── train/
+│   ├── img/         # Training receipt images
+│   ├── box/         # Bounding box annotations
+│   └── entities/    # Entity annotations
+└── test/
+    ├── img/         # Test receipt images  
+    ├── box/         # Test bounding boxes
+    └── entities/    # Test entity annotations
+```
+
+## Target Metrics
+
+- **Detection IoU:** ≥85%
+- **Character Accuracy:** ≥90%
+
+The training script automatically monitors progress toward these targets and reports when they are achieved.
+
+## Configuration
+
+Edit `configs/config.yaml` to adjust:
+- Data paths
+- Training parameters (epochs, batch size, learning rates)
+- Target thresholds
+
+## Models
+
+- **DBNet:** Text detection using Differentiable Binarization
+- **CRNN:** Text recognition using CNN + RNN + CTC
+
+Note: Model implementations are currently skeleton code that needs to be completed for full functionality.
 
 ## 📊 Current Status
 
